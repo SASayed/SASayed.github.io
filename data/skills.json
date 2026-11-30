@@ -1,0 +1,102 @@
+[
+  {
+    "group": "GIS & Remote Sensing",
+    "icon": "fa-solid fa-earth-africa",
+    "items": [
+      "ArcGIS",
+      "QGIS",
+      "GRASS GIS",
+      "GDAL/OGR",
+      "GeoServer",
+      "Google Earth Engine",
+      "Satellite imagery analysis"
+    ]
+  },
+  {
+    "group": "Web GIS & Full-Stack",
+    "icon": "fa-solid fa-layer-group",
+    "items": [
+      "Django / GeoDjango",
+      "Flask",
+      "FastAPI",
+      "Leaflet",
+      "OpenLayers",
+      "Mapbox",
+      "REST APIs",
+      "WMS / WFS / WMTS",
+      "Java (Spring MVC)",
+      "Docker"
+    ]
+  },
+  {
+    "group": "Spatial Databases",
+    "icon": "fa-solid fa-database",
+    "items": [
+      "PostgreSQL / PostGIS",
+      "Enterprise geodatabases",
+      "Raster geodatabases",
+      "Data management & QC"
+    ]
+  },
+  {
+    "group": "AI/ML & Spatial Analytics",
+    "icon": "fa-solid fa-brain",
+    "items": [
+      "Predictive modeling",
+      "Ensemble learning",
+      "Deep learning",
+      "Raster analysis",
+      "Network analysis",
+      "Spatial decision support"
+    ]
+  },
+  {
+    "group": "Mobile",
+    "icon": "fa-solid fa-mobile-screen",
+    "items": [
+      "React Native",
+      "Offline-first (SQLite)",
+      "Background sync",
+      "JWT authentication",
+      "Android (Java)"
+    ]
+  },
+  {
+    "group": "BI & Big Data",
+    "icon": "fa-solid fa-chart-column",
+    "items": [
+      "Power BI",
+      "ArcGIS for Power BI",
+      "Carto",
+      "Excel & Power Query",
+      "Apache Spark",
+      "Apache Kafka"
+    ]
+  },
+  {
+    "group": "Programming",
+    "icon": "fa-solid fa-code",
+    "items": [
+      "Python",
+      "GeoPandas",
+      "Shapely",
+      "ArcPy",
+      "JavaScript",
+      "SQL",
+      "Java",
+      "C#",
+      "R"
+    ]
+  },
+  {
+    "group": "Leadership & Delivery",
+    "icon": "fa-solid fa-people-group",
+    "items": [
+      "Team leadership",
+      "Solution architecture",
+      "Full SDLC",
+      "Tender technical proposals",
+      "GIS training"
+    ]
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "year": 2026,
+    "title": "Intelligent Transportation Systems for Urban Environments: A Hybrid Offline-Online Framework for Traffic Prediction and Dynamic Routing",
+    "authors": "S. A. Sayed, Y. Abdelhamid, H. A. Hefny",
+    "venue": "International Journal of Intelligent Engineering and Systems, 19(3)",
+    "type": "Journal article",
+    "topic": "traffic",
+    "url": "https://inass.org/wp-content/uploads/2025/12/2026033113-2.pdf"
+  },
+  {
+    "year": 2025,
+    "title": "Intelligent Traffic Flow Prediction Using Deep Learning Techniques: A Comparative Study",
+    "authors": "S. A. Sayed, Y. Abdel-Hamid, H. A. Hefny",
+    "venue": "SN Computer Science, 6, 60",
+    "type": "Journal article",
+    "topic": "traffic",
+    "url": "https://doi.org/10.1007/s42979-024-03552-3"
+  },
+  {
+    "year": 2024,
+    "title": "Programming an Interactive Map to Enhance Clients' Participation in Site Selection of E-Marketing in Cairo and Giza Governorates, Egypt",
+    "authors": "R. Alkot Mohamed, S. Ahmed Sayed",
+    "venue": "IntechOpen",
+    "type": "Book chapter",
+    "topic": "webgis",
+    "url": "https://doi.org/10.5772/intechopen.1002489"
+  },
+  {
+    "year": 2023,
+    "title": "Traffic Flow Prediction Using Big Data and Geographic Information Systems: A Survey of Data Sources, Frameworks, Challenges, and Opportunities",
+    "authors": "",
+    "venue": "International Journal of Computing and Digital Systems",
+    "type": "Review",
+    "topic": "traffic",
+    "url": "https://doi.org/10.12785/ijcds/140147"
+  },
+  {
+    "year": 2023,
+    "title": "Artificial Intelligence-Based Traffic Flow Prediction: A Comprehensive Review",
+    "authors": "",
+    "venue": "Journal of Electrical Systems and Information Technology",
+    "type": "Review",
+    "topic": "traffic",
+    "url": "https://doi.org/10.1186/s43067-023-00081-6"
+  },
+  {
+    "year": 2023,
+    "title": "Sentinel-2 Satellite Imagery for Retrieving and Mapping Soil Properties Using Machine Learning",
+    "authors": "M. E. Amin, et al.",
+    "venue": "Applications of Remote Sensing and GIS, Springer Proceedings in Earth and Environmental Sciences",
+    "type": "Book chapter",
+    "topic": "rs",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-40447-4_32"
+  },
+  {
+    "year": 2023,
+    "title": "Deep Learning Methods Used in Remote Sensing Images: A Review",
+    "authors": "E. M. Rewhel, J. Li, A. A. Hamed, H. M. Keshk, A. S. Mahmoud, S. A. Sayed, et al.",
+    "venue": "Journal of Environmental & Earth Sciences, 5(1), 33–64",
+    "type": "Review",
+    "topic": "rs",
+    "url": "https://journals.bilpubgroup.com/index.php/jees/article/view/5232/4846"
+  },
+  {
+    "year": 2023,
+    "title": "A Comparative Study of Big Data Use in Egyptian Agriculture",
+    "authors": "",
+    "venue": "Journal of Electrical Systems and Information Technology",
+    "type": "Journal article",
+    "topic": "agri",
+    "url": "https://doi.org/10.1186/s43067-023-00090-5"
+  },
+  {
+    "year": 2023,
+    "title": "Investigation on the Use of Ensemble Learning and Big Data in Crop Identification",
+    "authors": "",
+    "venue": "Heliyon",
+    "type": "Journal article",
+    "topic": "agri",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e13339"
+  },
+  {
+    "year": 2022,
+    "title": "Programming an Interactive Map to Enhance Clients' Participation in Site Selection of E-Marketing, in Cairo and Giza Governorates, Egypt",
+    "authors": "",
+    "venue": "Bulletin de la Société de Géographie d'Egypte",
+    "type": "Journal article",
+    "topic": "webgis",
+    "url": "https://doi.org/10.21608/bsge.2022.151512.1011"
+  },
+  {
+    "year": 2022,
+    "title": "Enhancing Hybrid Learning Using Open Source GIS-Based Maps Archiving System",
+    "authors": "",
+    "venue": "The Egyptian Journal of Remote Sensing and Space Science",
+    "type": "Journal article",
+    "topic": "webgis",
+    "url": "https://doi.org/10.1016/j.ejrs.2022.07.003"
+  },
+  {
+    "year": 2022,
+    "title": "A Conceptual Framework for Using Big Data in Egyptian Agriculture",
+    "authors": "",
+    "venue": "International Journal of Advanced Computer Science and Applications, 13(3)",
+    "type": "Journal article",
+    "topic": "agri",
+    "url": "https://doi.org/10.14569/IJACSA.2022.0130322"
+  },
+  {
+    "year": 2021,
+    "title": "Satellite Imagery Super-Resolution Using Squeeze-and-Excitation-Based GAN",
+    "authors": "",
+    "venue": "International Journal of Aeronautical and Space Sciences",
+    "type": "Journal article",
+    "topic": "rs",
+    "url": "https://doi.org/10.1007/s42405-021-00396-6"
+  },
+  {
+    "year": 2021,
+    "title": "Hyperspectral Change Detection Based on Modification of UNet Neural Networks",
+    "authors": "",
+    "venue": "Journal of Applied Remote Sensing",
+    "type": "Journal article",
+    "topic": "rs",
+    "url": "https://doi.org/10.1117/1.JRS.15.028505"
+  },
+  {
+    "year": 2020,
+    "title": "A WebGIS Decision Support System for Wadi El Natrun Rural Land Management",
+    "authors": "",
+    "venue": "21st International Arab Conference on Information Technology (ACIT 2020)",
+    "type": "Conference paper",
+    "topic": "webgis",
+    "url": "https://doi.org/10.1109/ACIT50332.2020.9300106"
+  },
+  {
+    "year": 2020,
+    "title": "Learning to Hash with Convolutional Network for Multi-Label Remote Sensing Image Retrieval",
+    "authors": "",
+    "venue": "International Journal of Intelligent Engineering and Systems",
+    "type": "Journal article",
+    "topic": "rs",
+    "url": "https://doi.org/10.22266/ijies2020.1031.47"
+  },
+  {
+    "year": 2018,
+    "title": "Mobile-Based Routes Network Analysis for Emergency Response Using an Enhanced Dijkstra's Algorithm and AHP",
+    "authors": "",
+    "venue": "International Journal of Intelligent Engineering and Systems",
+    "type": "Journal article",
+    "topic": "traffic",
+    "url": "https://doi.org/10.22266/IJIES2018.1231.25"
+  },
+  {
+    "year": 2017,
+    "title": "GIS-Based Network Analysis for the Roads Network of the Greater Cairo Area",
+    "authors": "",
+    "venue": "CEUR Workshop Proceedings",
+    "type": "Conference paper",
+    "topic": "traffic",
+    "url": "https://ceur-ws.org/Vol-2144/paper2.pdf"
+  },
+  {
+    "year": 2015,
+    "title": "Implementation of an Investment Information System Based on Google Maps API",
+    "authors": "",
+    "venue": "International Journal of Advanced Research in Computer and Communication Engineering",
+    "type": "Journal article",
+    "topic": "webgis",
+    "url": "https://ijarcce.com/wp-content/uploads/2015/10/IJARCCE-83.pdf"
+  }
+]

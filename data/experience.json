@@ -1,0 +1,63 @@
+[
+  {
+    "title": "Geospatial Technology & Digital Solutions Lead",
+    "company": "Environmental Horizons Co.",
+    "location": "Riyadh, Saudi Arabia",
+    "period": "Jan 2026 – Present",
+    "items": [
+      "Lead the geospatial technology and digital solutions function, setting technical direction and architecture for GIS, spatial analytics, and software projects",
+      "Lead the design and development of EnvSurvey: an offline-first React Native field survey app and a Django/PostgreSQL management platform with role-based access, KPI analytics, and automated reporting for wastewater treatment stations",
+      "Oversee the development of Web GIS platforms for station mapping, data search and export, and compliance map production",
+      "Coordinate spatial analytics and machine learning work for environmental assessment projects",
+      "Define data management standards and workflows for spatial databases and GIS deliverables",
+      "Prepare GIS scopes of work, methodologies, and solution designs for government and environmental tenders",
+      "Supervise and mentor GIS analysts and developers, and design internal GIS and spatial analysis training"
+    ]
+  },
+  {
+    "title": "GIS Expert",
+    "company": "Environmental Horizons Co.",
+    "location": "Riyadh, Saudi Arabia",
+    "period": "Dec 2023 – Dec 2025",
+    "items": [
+      "Prepared GIS data for map production",
+      "Designed and developed spatial databases to organize GIS data management and map production",
+      "Analyzed remotely sensed data, built raster geodatabases, and prepared data reports and presentations",
+      "Performed statistical analysis of data using Excel and Python",
+      "Created thematic maps to present, organize, and categorize survey data",
+      "Compiled data from satellite imagery, survey data, and aerial photographs to produce maps and charts",
+      "Updated maps and charts using new data sources and techniques",
+      "Designed and deployed interactive GIS dashboards using Mapbox, Carto, and Power BI for decision-makers"
+    ]
+  },
+  {
+    "title": "Senior GIS Developer",
+    "company": "National Authority for Remote Sensing and Space Sciences (NARSS)",
+    "location": "Cairo, Egypt",
+    "period": "Jul 2015 – Dec 2023",
+    "items": [
+      "Led a team of GIS analysts in developing GIS infrastructure for national-level geospatial data",
+      "Developed and maintained Web GIS applications using Python, Django, Leaflet, and OpenLayers",
+      "Designed and implemented spatial databases using PostgreSQL/PostGIS",
+      "Led GIS data acquisition, conversion, and integration workflows for spatial analysis",
+      "Integrated GIS functionality with web services and APIs for data visualization and analysis",
+      "Applied machine learning techniques to analyze spatial patterns in environmental and social datasets",
+      "Conducted spatial analysis to support urban planning, environmental management, and infrastructure projects",
+      "Took part in the full software development lifecycle, from requirements and design to testing, deployment, and maintenance"
+    ]
+  },
+  {
+    "title": "Junior GIS Developer",
+    "company": "National Authority for Remote Sensing and Space Sciences (NARSS)",
+    "location": "Cairo, Egypt",
+    "period": "Nov 2010 – Jul 2015",
+    "items": [
+      "Developed Web GIS modules and geoportal components using Java (Spring MVC), GeoServer, and OpenLayers",
+      "Prepared, digitized, and converted spatial data into GIS formats and loaded it into spatial databases",
+      "Published map layers and web services (WMS/WFS) through GeoServer",
+      "Wrote Python scripts to automate routine GIS data processing tasks",
+      "Produced maps and supported spatial analysis for land management and planning projects",
+      "Supported testing, documentation, and maintenance of GIS applications under senior developers"
+    ]
+  }
+]

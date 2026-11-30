@@ -1,0 +1,56 @@
+{
+  "name": "Sayed Ahmed Sayed",
+  "headline": "Geospatial Technology & Digital Solutions Lead",
+  "subheadline": "AI/ML & Spatial Analytics · Principal GIS Developer · BI & Mobile Solutions",
+  "intro": "I design and build GIS platforms, spatial databases, field data apps, and dashboards for environmental and utility projects. I also research machine learning for traffic prediction and remote sensing.",
+  "location": "Riyadh, Saudi Arabia",
+  "email": "se.sayedahmed@gmail.com",
+  "cv_pdf": "assets/Sayed_Ahmed_Sayed_CV.pdf",
+  "photo": "assets/img/sayed-ahmed.jpg",
+  "about": [
+    "I lead geospatial technology and digital solutions at Environmental Horizons Co. in Riyadh. My team and I build the GIS platforms, spatial databases, mobile data collection apps, and dashboards used in environmental and utility projects across Saudi Arabia.",
+    "My work covers the full path of spatial data: collecting it in the field, organizing it in spatial databases, analyzing it, and delivering it as web maps, dashboards, and reports. I also write the GIS scopes of work and methodologies for the technical side of tenders.",
+    "Before joining Environmental Horizons in 2023, I spent thirteen years at the National Authority for Remote Sensing and Space Sciences (NARSS) in Cairo. I started there as a GIS developer and later led a team of GIS analysts working on national-level spatial data.",
+    "Alongside my work, I am completing a PhD in Computer Science at Cairo University on real-time traffic flow prediction using streaming data and machine learning. My earlier publications cover remote sensing, big data in agriculture, and Web GIS."
+  ],
+  "research_summary": "My PhD research builds a hybrid offline-online framework for traffic flow prediction: traffic data is streamed through Apache Kafka, processed with Apache Spark, and passed to machine learning models that predict traffic conditions and support dynamic routing. Before and alongside it, I have published on remote sensing with deep learning, big data in agriculture, and Web GIS decision support.",
+  "languages": "Arabic (native) · English (fluent)",
+  "links": [
+    {
+      "name": "Email",
+      "url": "mailto:se.sayedahmed@gmail.com",
+      "icon": "fa-solid fa-envelope"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sayedahmedgis/",
+      "icon": "fa-brands fa-linkedin-in"
+    },
+    {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=-fKJn5AAAAAJ&hl=en",
+      "icon": "fa-brands fa-google-scholar"
+    },
+    {
+      "name": "ORCID",
+      "url": "https://orcid.org/0000-0003-0513-9434",
+      "icon": "fa-brands fa-orcid"
+    },
+    {
+      "name": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Sayed-Sayed-14",
+      "icon": "fa-brands fa-researchgate"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/SASayed",
+      "icon": "fa-brands fa-github"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/SayedAhmed86/",
+      "icon": "fa-brands fa-x-twitter"
+    }
+  ],
+  "career_start": "2010-11"
+}

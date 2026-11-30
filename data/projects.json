@@ -1,0 +1,299 @@
+[
+  {
+    "title": "EnvSurvey Field Survey App",
+    "category": "professional",
+    "context": "Client project · Saudi Arabia",
+    "description": "Cross-platform mobile app for environmental inspectors at wastewater treatment stations operated under the National Water Company (NWC). Inspectors follow a structured inspection workflow covering treatment processes, equipment, sludge management, and photo documentation. The app works fully offline and syncs surveys and georeferenced photos to the server when a connection is available.",
+    "tags": [
+      "React Native",
+      "OP-SQLite",
+      "REST API",
+      "JWT"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-mobile-screen-button",
+    "links": []
+  },
+  {
+    "title": "EnvSurvey Dashboard & Management Platform",
+    "category": "professional",
+    "context": "Client project · Saudi Arabia",
+    "description": "Web platform that runs the EnvSurvey program: role-based access, KPI charts by time period, a map of station coverage and inspector routes by sector, PDF and Excel reports, and client/project management that enforces contract dates. Project managers see only their assigned project data.",
+    "tags": [
+      "Django",
+      "PostgreSQL",
+      "Leaflet",
+      "Bootstrap 5",
+      "REST API"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-gauge",
+    "links": []
+  },
+  {
+    "title": "Environmental Monitoring & Station Mapping Platform",
+    "category": "professional",
+    "context": "Client project · Saudi Arabia",
+    "description": "Web mapping platform for NWC wastewater treatment stations. Users search and filter stations by name or administrative sector, export records to CSV, and produce print-ready maps of stations and sector boundaries for compliance reports.",
+    "tags": [
+      "Django",
+      "Leaflet",
+      "Bootstrap 5",
+      "Cartography"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-map-location-dot",
+    "links": []
+  },
+  {
+    "title": "Drought Vulnerability Assessment",
+    "category": "professional",
+    "context": "Consulting project · Saudi Arabia",
+    "description": "GIS-based machine learning model for drought prediction, used to assess the Kingdom's vulnerability to severe drought and to support long-term mitigation planning.",
+    "tags": [
+      "Machine Learning",
+      "GIS",
+      "Remote Sensing"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-sun-plant-wilt",
+    "links": []
+  },
+  {
+    "title": "Degraded Sites Assessment & Rehabilitation Plans",
+    "category": "professional",
+    "context": "Consulting project · Northern Saudi Arabia",
+    "description": "Assessment of the extent, causes, and impacts of land degradation using field data, remote sensing, and GIS analysis, to identify priority areas for restoration and propose land management practices. As part of the project, I built an interactive recovery wheel chart that scores soil, vegetation, water, climate, and remote sensing indicators on a 0–5 scale.",
+    "tags": [
+      "Remote Sensing",
+      "Spatial Analysis",
+      "ArcGIS",
+      "Apache ECharts"
+    ],
+    "image": "assets/img/recovery-wheel.jpg",
+    "icon": "fa-solid fa-mountain-sun",
+    "links": []
+  },
+  {
+    "title": "Real-Time Traffic Prediction & Dynamic Routing",
+    "category": "research",
+    "context": "PhD research · Cairo University",
+    "description": "Hybrid offline-online framework that streams traffic data through Apache Kafka, processes it with Apache Spark, and uses machine learning models to predict traffic flow and support dynamic routing.",
+    "tags": [
+      "Apache Kafka",
+      "Apache Spark",
+      "PySpark",
+      "Machine Learning"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-route",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://inass.org/wp-content/uploads/2025/12/2026033113-2.pdf"
+      }
+    ]
+  },
+  {
+    "title": "E-Marketing Site Selection Platform",
+    "category": "webgis",
+    "context": "Web GIS · Decision support",
+    "description": "Interactive map that lets clients take part in selecting e-marketing sites in Cairo and Giza governorates. Published as a journal paper and a book chapter.",
+    "tags": [
+      "Django",
+      "Leaflet",
+      "PostgreSQL"
+    ],
+    "image": "assets/img/e-marketing-map.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/SASayed/Suitability_Map"
+      },
+      {
+        "label": "Paper",
+        "url": "https://www.intechopen.com/chapters/1147490"
+      }
+    ]
+  },
+  {
+    "title": "GACU Geoportal",
+    "category": "webgis",
+    "context": "Open-source geoportal",
+    "description": "Federated, open-source maps archiving system to discover, preview, and retrieve geospatial data from multiple repositories.",
+    "tags": [
+      "Java",
+      "Spring MVC",
+      "Apache Solr",
+      "GeoServer"
+    ],
+    "image": "assets/img/gacu-geoportal.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1110982322000680"
+      }
+    ]
+  },
+  {
+    "title": "EGRET Crops Monitor",
+    "category": "webgis",
+    "context": "Web GIS platform",
+    "description": "Crop monitoring platform that uses remote sensing data to give farmers information on crop condition, water management, fertilization, and expected yield.",
+    "tags": [
+      "Django",
+      "PostgreSQL",
+      "Leaflet",
+      "Chart.js"
+    ],
+    "image": "assets/img/egret.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/SASayed/EGRET_CropMonitoring"
+      }
+    ]
+  },
+  {
+    "title": "BIGCROPDATA Platform",
+    "category": "webgis",
+    "context": "Web GIS platform",
+    "description": "Web system to estimate and monitor crop bio-physiological parameters, predict yield, and estimate irrigation water needs.",
+    "tags": [
+      "Django",
+      "PostgreSQL",
+      "Leaflet",
+      "Big Data"
+    ],
+    "image": "assets/img/bigcropdata.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/SASayed/STDF_CropMonitoring_Proj-master"
+      }
+    ]
+  },
+  {
+    "title": "Wadi El Natrun Rural Land Management",
+    "category": "webgis",
+    "context": "Web GIS · Development team member",
+    "description": "WebGIS decision support system for managing rural land in Wadi El Natrun, Beheira Governorate, Egypt.",
+    "tags": [
+      "Java",
+      "Spring MVC",
+      "PostgreSQL",
+      "ArcGIS API"
+    ],
+    "image": "assets/img/wadi-el-natrun.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/AKotb/Wadi_El-Natron"
+      },
+      {
+        "label": "Paper",
+        "url": "https://ieeexplore.ieee.org/document/9300106"
+      }
+    ]
+  },
+  {
+    "title": "Corona Virus Tracker",
+    "category": "mobile",
+    "context": "Android app · Development team member",
+    "description": "Android app for tracking COVID-19 cases on a map.",
+    "tags": [
+      "Android",
+      "Java",
+      "Google Maps API"
+    ],
+    "image": "assets/img/corona-tracker.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/AKotb/CoronaVirusTracker"
+      }
+    ]
+  },
+  {
+    "title": "Investment Information System",
+    "category": "webgis",
+    "context": "Web GIS application",
+    "description": "Web-based investment information system built on the Google Maps API. Published in 2015.",
+    "tags": [
+      "Google Maps API",
+      "JavaScript"
+    ],
+    "image": "",
+    "icon": "fa-solid fa-building-columns",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ijarcce.com/wp-content/uploads/2015/10/IJARCCE-83.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Traffic Flow Analytics Dashboard",
+    "category": "dashboards",
+    "context": "Power BI dashboard",
+    "description": "Dashboard for analyzing traffic flow patterns across multiple junctions.",
+    "tags": [
+      "Power BI",
+      "Power Query"
+    ],
+    "image": "assets/img/traffic-dashboard.jpg",
+    "icon": "",
+    "links": []
+  },
+  {
+    "title": "Project Management Dashboard",
+    "category": "dashboards",
+    "context": "Power BI dashboard",
+    "description": "Overview of project indicators, including benefits, costs, and profits.",
+    "tags": [
+      "Power BI",
+      "Power Query"
+    ],
+    "image": "assets/img/project-management-dashboard.jpg",
+    "icon": "",
+    "links": []
+  },
+  {
+    "title": "Sales Analysis Dashboard",
+    "category": "dashboards",
+    "context": "Power BI dashboard",
+    "description": "Sales performance overview covering orders, customers, sales value, and profit.",
+    "tags": [
+      "Power BI",
+      "Power Query"
+    ],
+    "image": "assets/img/sales-dashboard.jpg",
+    "icon": "",
+    "links": []
+  },
+  {
+    "title": "Pizza Sales Analysis Dashboard",
+    "category": "dashboards",
+    "context": "Excel dashboard",
+    "description": "Sales overview by time, product category, and size, built in Excel with Power Query.",
+    "tags": [
+      "Excel",
+      "Power Query",
+      "ETL"
+    ],
+    "image": "assets/img/pizza-dashboard.jpg",
+    "icon": "",
+    "links": [
+      {
+        "label": "Excel file",
+        "url": "assets/files/Pizza_Dataset_Dashboard.xlsx"
+      }
+    ]
+  }
+]

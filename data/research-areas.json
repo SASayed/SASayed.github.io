@@ -1,0 +1,22 @@
+[
+  {
+    "id": "traffic",
+    "name": "Traffic prediction & transportation",
+    "description": "Traffic flow prediction with machine learning and streaming data (Kafka, Spark), and GIS network analysis for routing. This is the focus of my PhD."
+  },
+  {
+    "id": "rs",
+    "name": "Remote sensing & deep learning",
+    "description": "Deep learning for satellite and hyperspectral imagery: super-resolution, change detection, image retrieval, and soil property mapping."
+  },
+  {
+    "id": "agri",
+    "name": "Big data in agriculture",
+    "description": "Big data frameworks and ensemble learning for crop identification and agricultural decision-making in Egypt."
+  },
+  {
+    "id": "webgis",
+    "name": "Web GIS & decision support",
+    "description": "Web GIS systems for land management, site selection, and map archiving."
+  }
+]
